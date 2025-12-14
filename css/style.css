@@ -1,0 +1,119 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  margin: 0;
+  color: #e5e7eb;
+}
+
+header {
+  padding: 40px 20px;
+  text-align: center;
+  background: rgba(15, 23, 42, 0.85);
+  border-bottom: 1px solid #1e293b;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+header p {
+  margin-top: 8px;
+  font-size: 1.1rem;
+  color: #94a3b8;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px;
+  background: rgba(2, 6, 23, 0.9);
+}
+
+nav a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-weight: 600;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #38bdf8;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: rgba(15, 23, 42, 0.75);
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+h2 {
+  color: #38bdf8;
+  margin-top: 0;
+  border-left: 4px solid #38bdf8;
+  padding-left: 10px;
+}
+
+ul {
+  line-height: 1.8;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th {
+  text-align: left;
+  background: #020617;
+  color: #38bdf8;
+  padding: 12px;
+  width: 30%;
+}
+
+table td {
+  padding: 12px;
+  background: rgba(2, 6, 23, 0.6);
+}
+
+table tr {
+  border-bottom: 1px solid #1e293b;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin: 20px;
+    padding: 25px;
+  }
+}
